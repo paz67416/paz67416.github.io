@@ -1,0 +1,23 @@
+{
+  "name": "夕暮れの部屋｜構えラボ",
+  "short_name": "夕暮れの部屋",
+  "description": "探索と保留で、同じ部屋の見え方を比べる観察ゲーム。",
+  "lang": "ja",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#faf8f1",
+  "theme_color": "#faf8f1",
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
