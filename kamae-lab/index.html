@@ -19,6 +19,19 @@
 <body>
   <div id="loading" role="status">夕暮れの部屋を読み込んでいます…</div>
   <noscript>構えラボを使うにはブラウザでJavaScriptを有効にしてください。</noscript>
+  <script>
+    const startupScriptUrls = [
+      new URL("flutter_bootstrap.js", document.baseURI).href,
+      new URL("main.dart.js", document.baseURI).href,
+    ];
+    document.addEventListener("error", (event) => {
+      if (event.target instanceof HTMLScriptElement &&
+          startupScriptUrls.includes(event.target.src)) {
+        const loading = document.getElementById("loading");
+        if (loading) loading.textContent = "読み込めませんでした。ページを再読み込みしてください。";
+      }
+    }, true);
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
